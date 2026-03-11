@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: orderservice
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://158.178.246.204:3006/batch16_order
+    username: postgres
+    password: EzeX24QUrUpUU3MabkzocHHRcIZ8cxiaDbbftRI5JQgiF4dPLGoDjyPQp9wK7mCT
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        show_sql: true
+
+server:
+  port: 8083
+  servlet:
+    context-path: /order
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
